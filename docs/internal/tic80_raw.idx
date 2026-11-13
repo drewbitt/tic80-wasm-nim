@@ -1,0 +1,207 @@
+nimTitle	tic80_raw	internal/tic80_raw.html	module internal/tic80_raw		0
+nim	TileSize	internal/tic80_raw.html#TileSize	const TileSize		2
+nim	Width	internal/tic80_raw.html#Width	const Width		3
+nim	Height	internal/tic80_raw.html#Height	const Height		4
+nim	WidthTiles	internal/tic80_raw.html#WidthTiles	const WidthTiles		5
+nim	HeightTiles	internal/tic80_raw.html#HeightTiles	const HeightTiles		6
+nim	Bpp	internal/tic80_raw.html#Bpp	const Bpp		7
+nim	Key_Null	internal/tic80_raw.html#Key_Null	Key.Key_Null		10
+nim	Key_A	internal/tic80_raw.html#Key_A	Key.Key_A		10
+nim	Key_B	internal/tic80_raw.html#Key_B	Key.Key_B		10
+nim	Key_C	internal/tic80_raw.html#Key_C	Key.Key_C		10
+nim	Key_D	internal/tic80_raw.html#Key_D	Key.Key_D		10
+nim	Key_E	internal/tic80_raw.html#Key_E	Key.Key_E		10
+nim	Key_F	internal/tic80_raw.html#Key_F	Key.Key_F		10
+nim	Key_G	internal/tic80_raw.html#Key_G	Key.Key_G		10
+nim	Key_H	internal/tic80_raw.html#Key_H	Key.Key_H		10
+nim	Key_I	internal/tic80_raw.html#Key_I	Key.Key_I		10
+nim	Key_J	internal/tic80_raw.html#Key_J	Key.Key_J		10
+nim	Key_K	internal/tic80_raw.html#Key_K	Key.Key_K		10
+nim	Key_L	internal/tic80_raw.html#Key_L	Key.Key_L		10
+nim	Key_M	internal/tic80_raw.html#Key_M	Key.Key_M		10
+nim	Key_N	internal/tic80_raw.html#Key_N	Key.Key_N		10
+nim	Key_O	internal/tic80_raw.html#Key_O	Key.Key_O		10
+nim	Key_P	internal/tic80_raw.html#Key_P	Key.Key_P		10
+nim	Key_Q	internal/tic80_raw.html#Key_Q	Key.Key_Q		10
+nim	Key_R	internal/tic80_raw.html#Key_R	Key.Key_R		10
+nim	Key_S	internal/tic80_raw.html#Key_S	Key.Key_S		10
+nim	Key_T	internal/tic80_raw.html#Key_T	Key.Key_T		10
+nim	Key_U	internal/tic80_raw.html#Key_U	Key.Key_U		10
+nim	Key_V	internal/tic80_raw.html#Key_V	Key.Key_V		10
+nim	Key_W	internal/tic80_raw.html#Key_W	Key.Key_W		10
+nim	Key_X	internal/tic80_raw.html#Key_X	Key.Key_X		10
+nim	Key_Y	internal/tic80_raw.html#Key_Y	Key.Key_Y		10
+nim	Key_Z	internal/tic80_raw.html#Key_Z	Key.Key_Z		10
+nim	Key_0	internal/tic80_raw.html#Key_0	Key.Key_0		10
+nim	Key_1	internal/tic80_raw.html#Key_1	Key.Key_1		10
+nim	Key_2	internal/tic80_raw.html#Key_2	Key.Key_2		10
+nim	Key_3	internal/tic80_raw.html#Key_3	Key.Key_3		10
+nim	Key_4	internal/tic80_raw.html#Key_4	Key.Key_4		10
+nim	Key_5	internal/tic80_raw.html#Key_5	Key.Key_5		10
+nim	Key_6	internal/tic80_raw.html#Key_6	Key.Key_6		10
+nim	Key_7	internal/tic80_raw.html#Key_7	Key.Key_7		10
+nim	Key_8	internal/tic80_raw.html#Key_8	Key.Key_8		10
+nim	Key_9	internal/tic80_raw.html#Key_9	Key.Key_9		10
+nim	Key_Minus	internal/tic80_raw.html#Key_Minus	Key.Key_Minus		10
+nim	Key_Equals	internal/tic80_raw.html#Key_Equals	Key.Key_Equals		10
+nim	Key_Leftbracket	internal/tic80_raw.html#Key_Leftbracket	Key.Key_Leftbracket		10
+nim	Key_Rightbracket	internal/tic80_raw.html#Key_Rightbracket	Key.Key_Rightbracket		10
+nim	Key_Backslash	internal/tic80_raw.html#Key_Backslash	Key.Key_Backslash		10
+nim	Key_Semicolon	internal/tic80_raw.html#Key_Semicolon	Key.Key_Semicolon		10
+nim	Key_Apostrophe	internal/tic80_raw.html#Key_Apostrophe	Key.Key_Apostrophe		10
+nim	Key_Grave	internal/tic80_raw.html#Key_Grave	Key.Key_Grave		10
+nim	Key_Comma	internal/tic80_raw.html#Key_Comma	Key.Key_Comma		10
+nim	Key_Period	internal/tic80_raw.html#Key_Period	Key.Key_Period		10
+nim	Key_Slash	internal/tic80_raw.html#Key_Slash	Key.Key_Slash		10
+nim	Key_Space	internal/tic80_raw.html#Key_Space	Key.Key_Space		10
+nim	Key_Tab	internal/tic80_raw.html#Key_Tab	Key.Key_Tab		10
+nim	Key_Return	internal/tic80_raw.html#Key_Return	Key.Key_Return		10
+nim	Key_Backspace	internal/tic80_raw.html#Key_Backspace	Key.Key_Backspace		10
+nim	Key_Delete	internal/tic80_raw.html#Key_Delete	Key.Key_Delete		10
+nim	Key_Insert	internal/tic80_raw.html#Key_Insert	Key.Key_Insert		10
+nim	Key_Pageup	internal/tic80_raw.html#Key_Pageup	Key.Key_Pageup		10
+nim	Key_Pagedown	internal/tic80_raw.html#Key_Pagedown	Key.Key_Pagedown		10
+nim	Key_Home	internal/tic80_raw.html#Key_Home	Key.Key_Home		10
+nim	Key_End	internal/tic80_raw.html#Key_End	Key.Key_End		10
+nim	Key_Up	internal/tic80_raw.html#Key_Up	Key.Key_Up		10
+nim	Key_Down	internal/tic80_raw.html#Key_Down	Key.Key_Down		10
+nim	Key_Left	internal/tic80_raw.html#Key_Left	Key.Key_Left		10
+nim	Key_Right	internal/tic80_raw.html#Key_Right	Key.Key_Right		10
+nim	Key_Capslock	internal/tic80_raw.html#Key_Capslock	Key.Key_Capslock		10
+nim	Key_Ctrl	internal/tic80_raw.html#Key_Ctrl	Key.Key_Ctrl		10
+nim	Key_Shift	internal/tic80_raw.html#Key_Shift	Key.Key_Shift		10
+nim	Key_Alt	internal/tic80_raw.html#Key_Alt	Key.Key_Alt		10
+nim	Key	internal/tic80_raw.html#Key	enum Key		10
+nim	P1_Up	internal/tic80_raw.html#P1_Up	Button.P1_Up		20
+nim	P1_Down	internal/tic80_raw.html#P1_Down	Button.P1_Down		20
+nim	P1_Left	internal/tic80_raw.html#P1_Left	Button.P1_Left		20
+nim	P1_Right	internal/tic80_raw.html#P1_Right	Button.P1_Right		20
+nim	P1_A	internal/tic80_raw.html#P1_A	Button.P1_A		20
+nim	P1_B	internal/tic80_raw.html#P1_B	Button.P1_B		20
+nim	P1_X	internal/tic80_raw.html#P1_X	Button.P1_X		20
+nim	P1_Y	internal/tic80_raw.html#P1_Y	Button.P1_Y		20
+nim	P2_Up	internal/tic80_raw.html#P2_Up	Button.P2_Up		20
+nim	P2_Down	internal/tic80_raw.html#P2_Down	Button.P2_Down		20
+nim	P2_Left	internal/tic80_raw.html#P2_Left	Button.P2_Left		20
+nim	P2_Right	internal/tic80_raw.html#P2_Right	Button.P2_Right		20
+nim	P2_A	internal/tic80_raw.html#P2_A	Button.P2_A		20
+nim	P2_B	internal/tic80_raw.html#P2_B	Button.P2_B		20
+nim	P2_X	internal/tic80_raw.html#P2_X	Button.P2_X		20
+nim	P2_Y	internal/tic80_raw.html#P2_Y	Button.P2_Y		20
+nim	P3_Up	internal/tic80_raw.html#P3_Up	Button.P3_Up		20
+nim	P3_Down	internal/tic80_raw.html#P3_Down	Button.P3_Down		20
+nim	P3_Left	internal/tic80_raw.html#P3_Left	Button.P3_Left		20
+nim	P3_Right	internal/tic80_raw.html#P3_Right	Button.P3_Right		20
+nim	P3_A	internal/tic80_raw.html#P3_A	Button.P3_A		20
+nim	P3_B	internal/tic80_raw.html#P3_B	Button.P3_B		20
+nim	P3_X	internal/tic80_raw.html#P3_X	Button.P3_X		20
+nim	P3_Y	internal/tic80_raw.html#P3_Y	Button.P3_Y		20
+nim	P4_Up	internal/tic80_raw.html#P4_Up	Button.P4_Up		20
+nim	P4_Down	internal/tic80_raw.html#P4_Down	Button.P4_Down		20
+nim	P4_Left	internal/tic80_raw.html#P4_Left	Button.P4_Left		20
+nim	P4_Right	internal/tic80_raw.html#P4_Right	Button.P4_Right		20
+nim	P4_A	internal/tic80_raw.html#P4_A	Button.P4_A		20
+nim	P4_B	internal/tic80_raw.html#P4_B	Button.P4_B		20
+nim	P4_X	internal/tic80_raw.html#P4_X	Button.P4_X		20
+nim	P4_Y	internal/tic80_raw.html#P4_Y	Button.P4_Y		20
+nim	Button	internal/tic80_raw.html#Button	enum Button		20
+nim	Null	internal/tic80_raw.html#Null	Color.Null		26
+nim	Color0	internal/tic80_raw.html#Color0	Color.Color0		26
+nim	Color1	internal/tic80_raw.html#Color1	Color.Color1		26
+nim	Color2	internal/tic80_raw.html#Color2	Color.Color2		26
+nim	Color3	internal/tic80_raw.html#Color3	Color.Color3		26
+nim	Color4	internal/tic80_raw.html#Color4	Color.Color4		26
+nim	Color5	internal/tic80_raw.html#Color5	Color.Color5		26
+nim	Color6	internal/tic80_raw.html#Color6	Color.Color6		26
+nim	Color7	internal/tic80_raw.html#Color7	Color.Color7		26
+nim	Color8	internal/tic80_raw.html#Color8	Color.Color8		26
+nim	Color9	internal/tic80_raw.html#Color9	Color.Color9		26
+nim	Color10	internal/tic80_raw.html#Color10	Color.Color10		26
+nim	Color11	internal/tic80_raw.html#Color11	Color.Color11		26
+nim	Color12	internal/tic80_raw.html#Color12	Color.Color12		26
+nim	Color13	internal/tic80_raw.html#Color13	Color.Color13		26
+nim	Color14	internal/tic80_raw.html#Color14	Color.Color14		26
+nim	Color15	internal/tic80_raw.html#Color15	Color.Color15		26
+nim	Color	internal/tic80_raw.html#Color	enum Color		26
+nim	VRAM	internal/tic80_raw.html#VRAM	object VRAM		30
+nim	MouseState	internal/tic80_raw.html#MouseState	object MouseState		41
+nim	TilesSize	internal/tic80_raw.html#TilesSize	const TilesSize		56
+nim	SpritesSize	internal/tic80_raw.html#SpritesSize	const SpritesSize		57
+nim	MapSize	internal/tic80_raw.html#MapSize	const MapSize		58
+nim	GamepadsSize	internal/tic80_raw.html#GamepadsSize	const GamepadsSize		59
+nim	MouseSize	internal/tic80_raw.html#MouseSize	const MouseSize		60
+nim	KeyboardSize	internal/tic80_raw.html#KeyboardSize	const KeyboardSize		61
+nim	SfxStateSize	internal/tic80_raw.html#SfxStateSize	const SfxStateSize		62
+nim	SoundRegistersSize	internal/tic80_raw.html#SoundRegistersSize	const SoundRegistersSize		63
+nim	WaveformsSize	internal/tic80_raw.html#WaveformsSize	const WaveformsSize		64
+nim	SfxSize	internal/tic80_raw.html#SfxSize	const SfxSize		65
+nim	MusicPatternsSize	internal/tic80_raw.html#MusicPatternsSize	const MusicPatternsSize		66
+nim	MusicTracksSize	internal/tic80_raw.html#MusicTracksSize	const MusicTracksSize		67
+nim	SoundStateSize	internal/tic80_raw.html#SoundStateSize	const SoundStateSize		68
+nim	StereoVolumeSize	internal/tic80_raw.html#StereoVolumeSize	const StereoVolumeSize		69
+nim	PersistentMemorySize	internal/tic80_raw.html#PersistentMemorySize	const PersistentMemorySize		70
+nim	SpriteFlagsSize	internal/tic80_raw.html#SpriteFlagsSize	const SpriteFlagsSize		71
+nim	SystemFontSize	internal/tic80_raw.html#SystemFontSize	const SystemFontSize		72
+nim	WasmFreeRamSize	internal/tic80_raw.html#WasmFreeRamSize	const WasmFreeRamSize		73
+nim	Framebuffer	internal/tic80_raw.html#Framebuffer	var Framebuffer		78
+nim	Tiles	internal/tic80_raw.html#Tiles	var Tiles		79
+nim	Sprites	internal/tic80_raw.html#Sprites	var Sprites		80
+nim	Map	internal/tic80_raw.html#Map	var Map		81
+nim	Gamepads	internal/tic80_raw.html#Gamepads	var Gamepads		82
+nim	Mouse	internal/tic80_raw.html#Mouse	var Mouse		83
+nim	Keyboard	internal/tic80_raw.html#Keyboard	var Keyboard		84
+nim	SfxState	internal/tic80_raw.html#SfxState	var SfxState		85
+nim	SoundRegisters	internal/tic80_raw.html#SoundRegisters	var SoundRegisters		86
+nim	Waveforms	internal/tic80_raw.html#Waveforms	var Waveforms		87
+nim	Sfx	internal/tic80_raw.html#Sfx	var Sfx		88
+nim	MusicPatterns	internal/tic80_raw.html#MusicPatterns	var MusicPatterns		89
+nim	MusicTracks	internal/tic80_raw.html#MusicTracks	var MusicTracks		90
+nim	SoundState	internal/tic80_raw.html#SoundState	var SoundState		91
+nim	StereoVolume	internal/tic80_raw.html#StereoVolume	var StereoVolume		92
+nim	PersistentMemory	internal/tic80_raw.html#PersistentMemory	var PersistentMemory		93
+nim	SpriteFlags	internal/tic80_raw.html#SpriteFlags	var SpriteFlags		94
+nim	SystemFont	internal/tic80_raw.html#SystemFont	var SystemFont		95
+nim	WasmFreeRam	internal/tic80_raw.html#WasmFreeRam	var WasmFreeRam		96
+nim	circ	internal/tic80_raw.html#circ,int32,int32,int32,Color	proc circ(x, y, radius: int32; color: Color)		107
+nim	circb	internal/tic80_raw.html#circb,int32,int32,int32,Color	proc circb(x, y, radius: int32; color: Color)		110
+nim	elli	internal/tic80_raw.html#elli,int32,int32,int32,int32,Color	proc elli(x, y, a, b: int32; color: Color)		113
+nim	ellib	internal/tic80_raw.html#ellib,int32,int32,int32,int32,Color	proc ellib(x, y, a, b: int32; color: Color)		116
+nim	clip	internal/tic80_raw.html#clip,int32,int32,int32,int32	proc clip(x, y, width, height: int32)		119
+nim	cls	internal/tic80_raw.html#cls,Color	proc cls(color: Color = Color0)		122
+nim	font	internal/tic80_raw.html#font,cstring,int32,int32,ptr.uint8,int8,int8,int8,bool,int8,bool	proc font(text: cstring; x, y: int32; trans_colors: ptr uint8; trans_count: int8;\n     char_width, char_height: int8; fixed: bool; scale: int8; alt: bool): int8		125
+nim	line	internal/tic80_raw.html#line,cfloat,cfloat,cfloat,cfloat,Color	proc line(x0, y0, x1, y1: cfloat; color: Color)		129
+nim	map	internal/tic80_raw.html#map,int32,int32,int32,int32,int32,int32,ptr.uint8,int8,int8,int32	proc map(x, y, w, h, sx, sy: int32; trans_colors: ptr uint8; colorCount: int8;\n    scale: int8; remap: int32)		132
+nim	pix	internal/tic80_raw.html#pix,int32,int32,Color	proc pix(x, y: int32; color: Color): uint8		136
+nim	print	internal/tic80_raw.html#print,cstring,int32,int32,Color,int32	proc print(text: cstring; x, y: int32; color: Color = Color15; fixed = false;\n      scale: int32 = 1; alt = false): int32		139
+nim	rect	internal/tic80_raw.html#rect,int32,int32,int32,int32,Color	proc rect(x, y, w, h: int32; color: Color)		143
+nim	rectb	internal/tic80_raw.html#rectb,int32,int32,int32,int32,Color	proc rectb(x, y, w, h: int32; color: Color)		146
+nim	spr	internal/tic80_raw.html#spr,int32,int32,int32,ptr.uint8,int8,int32,int32,int32,int32,int32	proc spr(id, x, y: int32; trans_colors: ptr uint8; color_count: int8;\n    scale, flip, rotate, w, h: int32)		149
+nim	tri	internal/tic80_raw.html#tri,cfloat,cfloat,cfloat,cfloat,cfloat,cfloat,Color	proc tri(x1, y1, x2, y2, x3, y3: cfloat; color: Color)		153
+nim	trib	internal/tic80_raw.html#trib,cfloat,cfloat,cfloat,cfloat,cfloat,cfloat,Color	proc trib(x1, y1, x2, y2, x3, y3: cfloat; color: Color)		156
+nim	ttri	internal/tic80_raw.html#ttri,cfloat,cfloat,cfloat,cfloat,cfloat,cfloat,cfloat,cfloat,cfloat,cfloat,cfloat,cfloat,int32,ptr.uint8,int8,cfloat,cfloat,cfloat,bool	proc ttri(x1, y1, x2, y2, x3, y3, u1, v1, u2, v2, u3, v3: cfloat; texsrc: int32;\n     trans_colors: ptr uint8; color_count: int8; z1, z2, z3: cfloat; depth: bool)		159
+nim	btn	internal/tic80_raw.html#btn,Button	proc btn(button: Button): uint32		168
+nim	btnp	internal/tic80_raw.html#btnp,Button,int32,int32	proc btnp(button: Button; hold: int32 = -1; period: int32 = -1): uint32		171
+nim	key	internal/tic80_raw.html#key,Key	proc key(key: Key): bool		174
+nim	keyp	internal/tic80_raw.html#keyp,Key,int32,int32	proc keyp(key: Key; hold: int32 = -1; period: int32 = -1): bool		177
+nim	mouse	internal/tic80_raw.html#mouse,ptr.MouseState	proc mouse(mouse_ptr_addy: ptr MouseState)		180
+nim	music	internal/tic80_raw.html#music,int32,int32,int32,bool,bool,int32,int32	proc music(track, frame, row: int32; loop, sustain: bool; tempo, speed: int32)		188
+nim	sfx	internal/tic80_raw.html#sfx,int32,int32,int32,int32,int32,int32,int32,int32	proc sfx(sfx_id, note, octave, duration, channel, volume_left, volume_right, speed: int32)		191
+nim	pmem	internal/tic80_raw.html#pmem,int32,int64	proc pmem(address: int32; value: int64): uint32		200
+nim	peek	internal/tic80_raw.html#peek,int32,int8	proc peek(address: int32; bits: int8 = 8): int8		203
+nim	peek1	internal/tic80_raw.html#peek1,int32	proc peek1(address: int32): int8		206
+nim	peek2	internal/tic80_raw.html#peek2,int32	proc peek2(address: int32): int8		209
+nim	peek4	internal/tic80_raw.html#peek4,int32	proc peek4(address: int32): int8		212
+nim	poke	internal/tic80_raw.html#poke,int32,int8,int8	proc poke(address: int32; value: int8; bits: int8 = 8)		215
+nim	poke1	internal/tic80_raw.html#poke1,int32,int8	proc poke1(address: int32; value: int8)		218
+nim	poke2	internal/tic80_raw.html#poke2,int32,int8	proc poke2(address: int32; value: int8)		221
+nim	poke4	internal/tic80_raw.html#poke4,int32,int8	proc poke4(address: int32; value: int8)		224
+nim	sync	internal/tic80_raw.html#sync,int32,int8	proc sync(mask: int32 = 0; bank: int8 = 0; to_cart = false)		227
+nim	vbank	internal/tic80_raw.html#vbank,int8	proc vbank(bank: int8): int8		230
+nim	fget	internal/tic80_raw.html#fget,int32,int8	proc fget(sprite_index: int32; flag: int8): bool		238
+nim	fset	internal/tic80_raw.html#fset,int32,int8,bool	proc fset(sprite_index: int32; flag: int8; value: bool): bool		241
+nim	mget	internal/tic80_raw.html#mget,int32,int32	proc mget(x, y: int32): int32		244
+nim	mset	internal/tic80_raw.html#mset,int32,int32,int32	proc mset(x, y, value: int32)		247
+nim	tstamp	internal/tic80_raw.html#tstamp	proc tstamp(): uint32		255
+nim	trace	internal/tic80_raw.html#trace,cstring,Color	proc trace(text: cstring; color: Color = Color15)		258
+nim	tic_exit	internal/tic80_raw.html#tic_exit	proc tic_exit()		264
+nim	tic_time	internal/tic80_raw.html#tic_time	proc tic_time(): cfloat		269

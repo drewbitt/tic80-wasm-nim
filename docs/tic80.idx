@@ -1,4 +1,4 @@
-nimTitle	tic80	tic80.html	module api/tic80		0
+nimTitle	tic80	tic80.html	module tic80		0
 nim	exportWasm	tic80.html#exportWasm.m,untyped	macro exportWasm(def: untyped): untyped		5
 nim	font	tic80.html#font,cstring,int32,int32,int8,int8,int8,bool,int8,bool	proc font(text: cstring; x, y: int32; transColor, char_width, char_height: int8;\n     fixed: bool; scale: int8; alt: bool): int8		15
 nim	map	tic80.html#map,int32,int32,int32,int32,int32,int32,Color,int8,int32	proc map(x: int32 = 0; y: int32 = 0; w: int32 = 30; h: int32 = 17; sx: int32 = 0;\n    sy: int32 = 0; transColor: Color = Null; scale: int8 = 1; remap: int32 = -1)		25
