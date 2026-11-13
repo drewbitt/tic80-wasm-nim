@@ -1,6 +1,6 @@
 # Package
 
-version       = "0.2.2"
+version       = "0.2.3"
 author        = "JanAkali"
 description   = "TIC-80 WASM Template"
 license       = "MIT"
@@ -13,34 +13,38 @@ requires "nim >= 2.0.0"
 
 # Tasks
 
-from std/os import commandLineParams, `/`
-from std/strformat import `&`
+import std/os
 
-proc argsAfterTask(name: string): seq[string] =
-  let args = commandLineParams()
-  for i in 0 ..< args.len:
-    if args[i].cmpIgnoreStyle(name) == 0:
-      return args[i+1 .. ^1]
+proc get_args(task_name: string): tuple[flags: string, target: string] =
+  let args = command_line_params()
+  for arg in args[args.find(task_name) + 1 .. ^1]:
+    if arg.startsWith "-": result.flags &= arg & " "
+    else: result.target = arg
+  if result.target == "": result.target = "src/main"
 
-proc verboseExec(cmd: string) =
-  echo "Exec: " & cmd
-  exec cmd
+proc get_base_cart(target: string): string =
+  let (dir, name, _) = target.splitFile()
+  dir / name & ".tic"
 
-proc startup() =
-  mkDir "build"
-  rmFile "build" / "main.wasm"
-  rmFile "build" / "main.tic"
+task buildwasm, "Build wasm binary":
+  let (flags, target) = get_args("buildwasm")
+  exec("nim c -o:cart.wasm " & flags & target)
 
-task editcart, "Open base cartridge with Tic-80 internal editor":
-  startup()
-  verboseExec(&"tic80 --skip --fs=\"{getCurrentDir()}/build\" --cmd=\"load ../src/main.tic & edit\"")
+task buildcart, "Build wasm binary and import it to tic80 cart":
+  rmFile("cart.tic")
+  let (flags, target) = get_args("buildcart")
+  let base_cart = get_base_cart(target)
+  exec("nim c -o:cart.wasm " & flags & target)
+  exec("tic80 --cli --fs=\"$PWD\" --cmd=\"load " & base_cart & " & import binary cart.wasm & save cart.tic & exit\"")
 
-task buildcart, "Build Tic-80 cartridge":
-  startup()
-  verboseExec("nim c " & argsAfterTask("buildcart").join" " & " -o:build/main.wasm src/main.nim")
-  verboseExec(&"tic80 --cli --fs=\"{getCurrentDir()}/build\" --cmd=\"load ../src/main.tic & import binary main.wasm & save main.tic & exit\"")
+task runcart, "Build wasm binary, import to tic80 and run it":
+  rmFile("cart.tic")
+  let (flags, target) = get_args("runcart")
+  let base_cart = get_base_cart(target)
+  exec("nim c -o:cart.wasm " & flags & target)
+  exec("tic80 --skip --fs=\"$PWD\" --cmd=\"load " & base_cart & " & import binary cart.wasm & save cart.tic & run\"")
 
-task runcart, "Build Tic-80 cartridge and launch it":
-  startup()
-  verboseExec("nim c " & argsAfterTask("runcart").join" " & " -o:build/main.wasm src/main.nim")
-  verboseExec(&"tic80 --skip --fs=\"{getCurrentDir()}/build\" --cmd=\"load ../src/main.tic & import binary main.wasm & save main.tic & run\"")
+task editcart, "Open base cart in tic80 editor":
+  let (_, target) = get_args("editcart")
+  let base_cart = get_base_cart(target)
+  exec("tic80 --skip --fs=\"$PWD\" --cmd=\"load " & base_cart & " & edit\"")

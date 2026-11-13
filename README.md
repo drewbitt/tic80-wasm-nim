@@ -89,6 +89,28 @@ To run a demo:
 sh build.sh demo/blockgame
 ```
 
+
+## Exceptions
+
+If you build in debug mode, you can get exception stacktraces and messages, by wrapping your code in `try: except:` block:
+
+```nim
+import tic80
+
+var x = 20
+
+proc main =
+  dec x
+  trace $(2 div x) # this will trigger division by zero and produce stack trace
+
+proc TIC {.exportWasm.} =
+  try: main()
+  except Exception as e:
+    trace "Traceback (most recent call last)\n" & getStackTrace(e) &
+          "\n\nError: " & $e.name & ": " & e.msg
+    texit()
+```
+
 ## Contributing
 
 Contributions are welcome! Please feel free to submit a pull request or open an issue on Codeberg.

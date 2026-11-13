@@ -1,4 +1,4 @@
-import api/tic80
+import tic80
 
 var
   t = 1

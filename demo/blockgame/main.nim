@@ -1,4 +1,4 @@
-import api/tic80
+import tic80
 import std/[sequtils, strutils, tables, random]
 
 const
