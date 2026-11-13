@@ -2,13 +2,10 @@ from std/os import `/`
 
 let wasi = getEnv("WASI_SDK_PATH")
 if wasi == "" and not defined(nimsuggest):
-  echo ""
-  echo "Error:"
-  echo "Download the WASI SDK (https://github.com/WebAssembly/wasi-sdk) and set the $WASI_SDK_PATH environment variable!"
-  echo ""
-  quit(-1)
+  quit("\nError:\nDownload the WASI SDK (https://github.com/WebAssembly/wasi-sdk) " &
+       "and set the $WASI_SDK_PATH environment variable!\n", QuitFailure)
 
-switch("path", "." / "src") # so demos could find `api/tic80` import
+switch("path", "." / "src") # so demos can `import tic80`
 
 switch("cc", "clang")
 switch("clang.exe", wasi / "bin" / "clang")
@@ -25,9 +22,14 @@ switch("define", "useMalloc")        # Use system malloc for smaller binary
 switch("noMain")                     # The only entrypoints are TIC and BOOT
 
 switch("passC", "--sysroot=" & (wasi / "share" / "wasi-sysroot"))
-switch("passL", "-Wl,-zstack-size=8192,--no-entry,--import-memory")
-switch("passL", "-Wl,--initial-memory=262144,--max-memory=262144,--global-base=98304")
+
 switch("passL", "-mexec-model=reactor")
+switch("passL", "-Wl,-zstack-size=106496")
+switch("passL", "-Wl,--stack-first")
+switch("passL", "-Wl,--no-entry")
+switch("passL", "-Wl,--import-memory")
+switch("passL", "-Wl,--initial-memory=262144")
+switch("passL", "-Wl,--max-memory=262144")
 
 when defined(release):
   switch("opt", "size")
@@ -37,7 +39,7 @@ when defined(release):
 else:
   switch("passL", "-Wl,--gc-sections")
 
-  # From WASM-4 template. Breaks print debugging, so it's off by default.
+  # From WASM-4 template. Uncomment if you don't need stack traces
   # switch("assertions", "off")
   # switch("checks", "off")
   # switch("stackTrace", "off")
