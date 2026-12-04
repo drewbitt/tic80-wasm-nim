@@ -2,6 +2,11 @@
 
 **TIC80-WASM-Nim** is a template for building TIC-80 WASM carts using the Nim programming language.
 
+> **Mirror.** The canonical repository is
+> [codeberg.org/janAkali/tic80-wasm-nim](https://codeberg.org/janAkali/tic80-wasm-nim).
+> This GitHub copy tracks `master` there and accepts no pull requests; send
+> changes upstream.
+
 ## Getting Started
 
 Follow the steps below to set up the project:
