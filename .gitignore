@@ -1,3 +1,5 @@
 .local
 cart.tic
 cart.wasm
+
+cart-small.wasm

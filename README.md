@@ -63,6 +63,31 @@ The main way to build and run your project is through nimble tasks defined in `c
   nimble editcart
   ```
 
+### Optional: smaller release WASM
+
+Install [Binaryen](https://github.com/WebAssembly/binaryen) so `wasm-opt` is on
+`PATH`, then run:
+
+```sh
+nimble buildsmall
+```
+
+This builds the regular `cart.wasm` with release settings and writes a separate
+`cart-small.wasm` using `wasm-opt -Oz`. To include it in a cartridge, load the
+base `.tic` in TIC-80, run `import binary cart-small.wasm`, and save a new `.tic`.
+The regular build and debug workflow remain available. Size and performance vary
+by game; test the optimized cart on your target TIC-80 version. These flags were
+tested with Binaryen 133, WASI SDK 34, and TIC-80 1.4.1.
+
+Run `bash tests/test-optimize-wasm.sh` with Nim, `wasm-opt`, `tic80`, and GNU
+`timeout` on `PATH` to check 120 frames of the original and optimized smoke cart.
+
+You can also optimize a different existing WASM file:
+
+```sh
+bash tools/optimize-wasm.sh input.wasm output.wasm
+```
+
 ### Method 2: Using Build Script
 
 Alternatively, you can use the `build.sh` script if you prefer not to use nimble tasks. The script accepts an optional directory path as an argument:

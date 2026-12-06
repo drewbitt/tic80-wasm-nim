@@ -30,6 +30,11 @@ task buildwasm, "Build wasm binary":
   let (flags, target) = get_args("buildwasm")
   exec("nim c -o:cart.wasm " & flags & target)
 
+task buildsmall, "Build an optional size-optimized release WASM (requires Binaryen)":
+  let (flags, target) = get_args("buildsmall")
+  exec("nim c -d:release -o:cart.wasm " & flags & target)
+  exec("bash tools/optimize-wasm.sh cart.wasm cart-small.wasm")
+
 task buildcart, "Build wasm binary and import it to tic80 cart":
   rmFile("cart.tic")
   let (flags, target) = get_args("buildcart")
